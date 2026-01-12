@@ -1,0 +1,92 @@
+# RELATÓRIO DE IMPLEMENTAÇÃO DE SERVIÇOS AWS
+
+Data: [data de inÃ­cio do projeto]
+Empresa: Abstergo Industries 
+ResponsÃ¡vel: Diego Sarti de Souza
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+## IntroduÃ§Ã£o
+Este relatório apresenta o processo de implementação de ferramentas na empresa Abstergo Industries, realizado por Diego Sarti.
+O objetivo do projeto foi selecionar e aplicar 3 serviços da AWS com foco direto na diminuição imediata de custos operacionais, sem impacto negativo na disponibilidade ou segurança dos sistemas.
+
+## DescriÃ§Ã£o do Projeto
+O projeto foi dividido em 3 etapas, cada uma endereçando um vetor clássico de desperdício em ambientes AWS: uso excessivo de recursos, falta de visibilidade de custos e armazenamento ineficiente.
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Etapa 1: 
+    Nome da ferramenta: 
+        AWS Cost Explorer
+
+    Foco da ferramenta:
+        Análise detalhada e visualização de custos por serviço, conta, região e tag.
+
+    Descrição do caso de uso:
+        Foi utilizado para identificar serviços com crescimento anormal de custos, recursos subutilizados e ausência de políticas de tagging. 
+            
+            A partir dos relatórios, foi possível:
+                Detectar instâncias EC2 superdimensionadas
+
+                Identificar ambientes de teste ativos fora do horário comercial
+
+                Priorizar ações de corte imediato de gastos
+
+📉 Resultado esperado: redução rápida por eliminação de desperdícios visíveis.
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Etapa 2:
+    Nome da ferramenta: 
+        AWS Trusted Advisor
+
+    Foco da ferramenta:
+        Recomendações automáticas de otimização de custos, segurança e performance.
+
+    Descrição do caso de uso:
+        Utilizado para identificar:
+
+    Instâncias EC2 ociosas ou com baixa utilização
+        Volumes EBS não anexados
+        Load Balancers sem tráfego
+
+As recomendações permitiram ações imediatas, como desligamento ou redimensionamento de recursos sem uso real.
+
+📉 Resultado esperado: redução direta de custos fixos mensais.
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Etapa 3: 
+    Nome da ferramenta: 
+        Amazon S3 Lifecycle Policies
+
+    Foco da ferramenta:
+        Otimização de custos de armazenamento.
+
+    Descrição do caso de uso:
+        Implementação de políticas de ciclo de vida para:
+
+    Mover dados antigos para classes de armazenamento mais baratas (S3 IA / Glacier)
+
+    Excluir automaticamente arquivos obsoletos
+
+Isso reduziu custos de armazenamento sem impacto nos dados críticos ou regulatórios.
+
+📉 Resultado esperado: economia contínua e automática no médio e longo prazo.
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+## ConclusÃ£o
+A implementação das ferramentas na Abstergo Industries tem como resultado esperado:
+
+    -> Redução imediata de custos operacionais
+
+    -> Maior controle e previsibilidade financeira (FinOps)
+
+    -> Eliminação de desperdícios recorrentes
+
+    ->  Base estruturada para decisões de escalabilidade futuras
+
+Recomenda-se a continuidade do uso das ferramentas, bem como a adoção futura de práticas avançadas de FinOps e automação de desligamento de recursos não produtivos.
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+## AnexosRelatórios do AWS Cost Explorer
+        -> Recomendações do AWS Trusted Advisor
+
+        -> Documentação de políticas de ciclo de vida do Amazon S3
+
+        -> Assinatura do Responsável pelo Projeto:
+
+Diego Sarti
+
